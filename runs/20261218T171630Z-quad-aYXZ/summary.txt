@@ -1,0 +1,7 @@
+20261218T171630Z-quad-aYXZ 915 samples 62.9 s armed
+relative_m -0.039 5.068 missing 0
+ground_mps 0.0 2.94 missing 0
+voltage_V 12.191 12.6 missing 0
+battery_pct 86.0 100.0 missing 0
+fix 6.0 6.0 missing 0
+heartbeat_age_s 0.059 0.97 missing 0

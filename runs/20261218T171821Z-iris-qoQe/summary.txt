@@ -1,0 +1,7 @@
+20261218T171821Z-iris-qoQe 757 samples 68.9 s armed
+relative_m 0.0 5.06 missing 0
+ground_mps 0.0 2.94 missing 0
+voltage_V 12.6 12.6 missing 0
+battery_pct 100.0 100.0 missing 0
+fix 6.0 6.0 missing 0
+heartbeat_age_s 0.001 1.748 missing 0

@@ -1,0 +1,8 @@
+
+Requesting state for world [iris_runway]...
+
+Model: [15]
+  - Name: iris_with_gimbal
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [0.003292 0.015468 5.189160]
+    [0.000219 0.045530 1.570910]

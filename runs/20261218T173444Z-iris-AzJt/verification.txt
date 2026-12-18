@@ -1,0 +1,1 @@
+PASS 20261218T173444Z-iris-AzJt | 690 armed samples | 5.40s in hover band | 4/4 waypoints | disarmed

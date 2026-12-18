@@ -1,0 +1,1 @@
+PASS 20261218T172053Z-iris-onyx | 690 armed samples | 5.30s in hover band | 4/4 waypoints | disarmed
