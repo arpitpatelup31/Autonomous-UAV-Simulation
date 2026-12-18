@@ -1,6 +1,6 @@
 #!/bin/bash
 set -eo pipefail
-source "$(dirname "$0")/env.sh"
+source "$(dirname "$0")/simulation-env.sh"
 cd "$ROOT"
 model=${1:-iris}
 case "$model" in iris|quad) ;; *) echo "Use iris or quad"; exit 2;; esac
@@ -27,7 +27,7 @@ if [[ $model == iris ]]; then
   defaults+=",$params/gazebo-iris.parm"
   model=JSON
 fi
-launch telemetry python3 "$ROOT/telemetry.py"
+launch telemetry python3 "$ROOT/telemetry_logger.py"
 launch sitl "$bin" --model "$model" --defaults "$defaults" --home=-35.363261,149.165230,584,353
 for i in {1..60}; do
   if ss -ltn | grep -q ':5760 '; then break; fi

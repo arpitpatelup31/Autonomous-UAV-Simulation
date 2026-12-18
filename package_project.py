@@ -4,9 +4,10 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 root = Path(__file__).resolve().parent
 files = [root / "README.md", *root.glob("*.py"), *root.glob("*.sh")]
-for run in (root / "runs").iterdir():
+files = [path for path in files if not path.is_symlink()]
+for run in (root / "examples").iterdir():
     if (run/"verification.txt").is_file():
-        for pattern in ("*.png", "*.csv", "*.txt", "model", "mav.parm", "flight.log", "mission-*.log"):
+        for pattern in ("*.png", "*.csv", "*.txt", "model", "mav.parm", "mission.log"):
             files.extend(run.glob(pattern))
 with ZipFile(root/"UAV-Interview.zip", "w", ZIP_DEFLATED) as out:
     for path in sorted(files):
